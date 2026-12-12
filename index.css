@@ -54,11 +54,12 @@ nav a:hover::after {
 }
 
 .hero {
-    height: calc(100vh - 100px);
+    min-height: calc(100vh - 100px);
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 0 8%;
+    gap: 40px;
 }
 
 .hero-text {
@@ -79,14 +80,12 @@ nav a:hover::after {
     -webkit-text-fill-color: transparent;
 }
 
-
 .hero-text h4 {
     font-size: 20px;
     font-weight: 600;
     margin-top: 12px;
     color: #00ffd5;
 }
-
 
 .hero-text p {
     margin: 20px 0 35px;
@@ -106,6 +105,7 @@ nav a:hover::after {
     border-radius: 30px;
     transition: 0.3s;
     margin-right: 15px;
+    margin-bottom: 15px;
 }
 
 .hero-text a:hover {
@@ -124,6 +124,7 @@ nav a:hover::after {
     flex-direction: column;
     justify-content: center;
     box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    flex-shrink: 0;
 }
 
 .hero-card h3 {
@@ -142,10 +143,21 @@ nav a:hover::after {
     opacity: 0.9;
 }
 
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+    font-size: 14px;
+    opacity: 0.6;
+}
+
+/* Responsive Design */
 @media (max-width: 900px) {
     .hero {
         flex-direction: column;
         text-align: center;
+        padding: 50px 8%;
     }
 
     .hero-card {
@@ -154,5 +166,25 @@ nav a:hover::after {
 
     nav {
         display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-text h2 {
+        font-size: 36px;
+    }
+
+    .hero-text h4 {
+        font-size: 18px;
+    }
+
+    .hero-text a {
+        margin-right: 5px;
+        padding: 11px 22px;
+    }
+
+    .hero-card {
+        width: 100%;
+        max-width: 320px;
     }
 }
