@@ -58,12 +58,13 @@ nav a:hover::after {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 8%;
+    padding: 40px 8%;
     gap: 40px;
 }
 
 .hero-text {
-    max-width: 600px;
+    max-width: 650px;
+    flex: 1;
 }
 
 .hero-text h2 {
@@ -80,32 +81,40 @@ nav a:hover::after {
     -webkit-text-fill-color: transparent;
 }
 
+.hero-text h3 {
+    font-size: 21px;
+    font-weight: 600;
+    margin-top: 12px;
+}
+
 .hero-text h4 {
-    font-size: 20px;
+    font-size: 19px;
     font-weight: 600;
     margin-top: 12px;
     color: #00ffd5;
+    line-height: 1.5;
 }
 
 .hero-text p {
-    margin: 20px 0 35px;
-    font-size: 16px;
-    line-height: 1.7;
-    opacity: 0.9;
+    margin: 18px 0;
+    font-size: 15px;
+    line-height: 1.8;
+    opacity: 0.92;
 }
 
 /* Buttons */
 .hero-text a {
     display: inline-block;
-    padding: 12px 30px;
+    padding: 12px 25px;
     background: linear-gradient(90deg, #00ffd5, #00c3ff);
     color: #000;
     text-decoration: none;
     font-weight: 600;
     border-radius: 30px;
     transition: 0.3s;
-    margin-right: 15px;
-    margin-bottom: 15px;
+    margin-right: 12px;
+    margin-top: 12px;
+    font-size: 14px;
 }
 
 .hero-text a:hover {
@@ -115,7 +124,7 @@ nav a:hover::after {
 
 .hero-card {
     width: 320px;
-    height: 400px;
+    min-height: 300px;
     background: rgba(255, 255, 255, 0.1);
     backdrop-filter: blur(15px);
     border-radius: 20px;
@@ -129,7 +138,7 @@ nav a:hover::after {
 
 .hero-card h3 {
     font-size: 22px;
-    margin-bottom: 15px;
+    margin-bottom: 20px;
     color: #00ffd5;
 }
 
@@ -138,7 +147,7 @@ nav a:hover::after {
 }
 
 .hero-card ul li {
-    margin-bottom: 12px;
+    margin-bottom: 15px;
     font-size: 15px;
     opacity: 0.9;
 }
@@ -147,7 +156,7 @@ nav a:hover::after {
 footer {
     text-align: center;
     padding: 20px;
-    margin-top: 60px;
+    margin-top: 30px;
     font-size: 14px;
     opacity: 0.6;
 }
@@ -160,8 +169,12 @@ footer {
         padding: 50px 8%;
     }
 
+    .hero-text {
+        max-width: 100%;
+    }
+
     .hero-card {
-        margin-top: 40px;
+        margin-top: 20px;
     }
 
     nav {
@@ -170,17 +183,34 @@ footer {
 }
 
 @media (max-width: 600px) {
+    header {
+        padding: 22px 6%;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
     .hero-text h2 {
         font-size: 36px;
     }
 
-    .hero-text h4 {
+    .hero-text h3 {
         font-size: 18px;
+    }
+
+    .hero-text h4 {
+        font-size: 17px;
+    }
+
+    .hero-text p {
+        font-size: 14px;
     }
 
     .hero-text a {
         margin-right: 5px;
-        padding: 11px 22px;
+        padding: 11px 20px;
+        font-size: 13px;
     }
 
     .hero-card {
