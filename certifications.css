@@ -1,0 +1,386 @@
+
+/* =================================
+   UNIVERSAL RESET
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* =================================
+   BODY
+================================= */
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* =================================
+   HEADER
+================================= */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+header h1 span {
+    color: #00ffd5;
+}
+
+
+/* =================================
+   NAVIGATION
+================================= */
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #fff;
+    position: relative;
+    font-size: 14px;
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+
+    width: 0;
+    height: 2px;
+
+    background: #00ffd5;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+
+/* =================================
+   CERTIFICATIONS SECTION
+================================= */
+
+.certifications {
+    flex: 1;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.certifications h2 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.certifications h2 span {
+    color: #00ffd5;
+}
+
+
+/* =================================
+   SECTION DESCRIPTION
+================================= */
+
+.section-description {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 45px;
+}
+
+
+/* =================================
+   CERTIFICATE CONTAINER
+================================= */
+
+.certificate-container {
+    max-width: 1050px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+
+    text-align: left;
+}
+
+
+/* =================================
+   CERTIFICATE CARD
+================================= */
+
+.certificate-card {
+    background: rgba(255, 255, 255, 0.1);
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+
+    padding: 20px;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+
+    transition: 0.3s ease;
+}
+
+.certificate-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 18px 35px rgba(0, 255, 213, 0.15);
+}
+
+
+/* =================================
+   CERTIFICATE IMAGE
+================================= */
+
+.certificate-image {
+    width: 100%;
+    margin-bottom: 20px;
+
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.certificate-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+
+    object-fit: contain;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.certificate-image img:hover {
+    opacity: 0.88;
+}
+
+
+/* =================================
+   CERTIFICATE LABEL
+================================= */
+
+.certificate-label {
+    display: inline-block;
+
+    color: #00ffd5;
+    background: rgba(0, 255, 213, 0.1);
+
+    border: 1px solid rgba(0, 255, 213, 0.3);
+
+    padding: 6px 12px;
+    border-radius: 20px;
+
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+
+    margin-bottom: 15px;
+}
+
+
+/* =================================
+   CERTIFICATE DETAILS
+================================= */
+
+.certificate-details h3 {
+    color: #00ffd5;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.certificate-details p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 12px;
+}
+
+.certificate-provider {
+    font-weight: 500;
+    color: #9dffdc !important;
+}
+
+
+/* =================================
+   VIEW CERTIFICATE BUTTON
+================================= */
+
+.certificate-btn {
+    display: inline-block;
+
+    margin-top: 8px;
+    padding: 11px 22px;
+
+    background: linear-gradient(90deg, #00ffd5, #00c3ff);
+
+    color: #0f2027;
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    border-radius: 25px;
+
+    transition: 0.3s ease;
+}
+
+.certificate-btn:link,
+.certificate-btn:visited {
+    color: #0f2027;
+    text-decoration: none;
+}
+
+.certificate-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 22px rgba(0, 255, 213, 0.3);
+}
+
+
+/* =================================
+   BACK BUTTON
+================================= */
+
+.back-section {
+    margin-top: 45px;
+}
+
+.back-btn {
+    display: inline-block;
+
+    padding: 11px 24px;
+
+    border: 1px solid #00ffd5;
+    border-radius: 25px;
+
+    color: #00ffd5;
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    transition: 0.3s ease;
+}
+
+.back-btn:visited {
+    color: #00ffd5;
+}
+
+.back-btn:hover {
+    background: #00ffd5;
+    color: #0f2027;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+
+    font-size: 14px;
+    opacity: 0.6;
+}
+
+
+/* =================================
+   TABLET RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+
+    .certifications {
+        padding: 50px 6%;
+    }
+
+    .certificate-container {
+        gap: 20px;
+    }
+
+    .certificate-card {
+        padding: 17px;
+    }
+
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 650px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 25px 5%;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 13px;
+    }
+
+    .certifications {
+        padding: 40px 6%;
+    }
+
+    .certifications h2 {
+        font-size: 29px;
+    }
+
+    .section-description {
+        font-size: 13px;
+        margin-bottom: 30px;
+    }
+
+    .certificate-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .certificate-card {
+        padding: 18px;
+    }
+
+    .certificate-details h3 {
+        font-size: 17px;
+    }
+
+    .certificate-details p {
+        font-size: 13px;
+    }
+
+    .back-section {
+        margin-top: 30px;
+    }
+
+}

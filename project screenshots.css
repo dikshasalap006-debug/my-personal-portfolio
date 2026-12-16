@@ -1,0 +1,166 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0b1220;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+    padding: 35px 0;
+}
+
+/* Back Link */
+.back-link {
+    display: inline-block;
+    color: #60a5fa;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 30px;
+    transition: color 0.3s;
+}
+
+.back-link:hover {
+    color: #ffffff;
+}
+
+/* Page Header */
+.page-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.page-header h1 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.page-header p {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* Gallery Sections */
+.gallery-section {
+    margin-bottom: 50px;
+}
+
+.gallery-section h2 {
+    font-size: 21px;
+    font-weight: 500;
+    margin-bottom: 22px;
+    padding-left: 12px;
+    border-left: 3px solid #3b82f6;
+}
+
+/* Gallery Grid */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* Individual Screenshot */
+.gallery-item {
+    background: #111c2e;
+    border: 1px solid #23334c;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.gallery-item img:hover {
+    opacity: 0.85;
+}
+
+.gallery-item p {
+    color: #dbeafe;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+/* Image Modal */
+.image-modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.95);
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.image-modal img {
+    max-width: 95%;
+    max-height: 90vh;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.close-modal {
+    position: absolute;
+    top: 18px;
+    right: 35px;
+    color: white;
+    font-size: 38px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 12px;
+    padding: 25px 0 10px;
+    border-top: 1px solid #23334c;
+}
+
+/* Mobile Responsive */
+@media (max-width: 650px) {
+
+    .container {
+        width: 92%;
+        padding-top: 25px;
+    }
+
+    .page-header h1 {
+        font-size: 25px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .gallery-section h2 {
+        font-size: 18px;
+    }
+
+    .image-modal {
+        padding: 15px;
+    }
+
+    .close-modal {
+        right: 20px;
+        top: 10px;
+    }
+}

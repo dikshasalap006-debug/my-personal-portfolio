@@ -1,5 +1,8 @@
 
-/* Universal Reset */
+/* =================================
+   UNIVERSAL RESET
+================================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -7,16 +10,25 @@
     font-family: 'Poppins', sans-serif;
 }
 
-/* Body */
+
+/* =================================
+   BODY
+================================= */
+
 body {
     min-height: 100vh;
     background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
     color: #fff;
+
     display: flex;
     flex-direction: column;
 }
 
-/* Header */
+
+/* =================================
+   HEADER
+================================= */
+
 header {
     display: flex;
     justify-content: space-between;
@@ -33,7 +45,11 @@ header h1 span {
     color: #00ffd5;
 }
 
-/* Navigation */
+
+/* =================================
+   NAVIGATION
+================================= */
+
 nav a {
     margin-left: 25px;
     text-decoration: none;
@@ -46,8 +62,10 @@ nav a::after {
     position: absolute;
     left: 0;
     bottom: -5px;
+
     width: 0;
     height: 2px;
+
     background: #00ffd5;
     transition: 0.3s;
 }
@@ -56,73 +74,147 @@ nav a:hover::after {
     width: 100%;
 }
 
-/* Projects Section */
+
+/* =================================
+   PROJECTS SECTION
+================================= */
+
 .projects {
-    padding: 80px 8%;
+    padding: 70px 8%;
     text-align: center;
     flex: 1;
 }
 
 .projects h2 {
     font-size: 36px;
-    margin-bottom: 50px;
+    margin-bottom: 45px;
 }
 
 .projects h2 span {
     color: #00ffd5;
 }
 
-/* Project Card */
+
+/* =================================
+   MAIN PROJECT CARD
+================================= */
+
 .project-card {
-    max-width: 850px;
+    max-width: 1000px;
     width: 100%;
     margin: auto;
+    padding: 40px;
+
+    text-align: left;
 
     background: rgba(255, 255, 255, 0.1);
+
     backdrop-filter: blur(15px);
     -webkit-backdrop-filter: blur(15px);
 
-    padding: 40px;
-    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 22px;
 
-    transition: 0.3s;
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+
+    transition: 0.3s ease;
 }
 
 .project-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 20px 40px rgba(0, 255, 213, 0.4);
+    box-shadow: 0 20px 40px rgba(0, 255, 213, 0.18);
 }
 
-/* Project Title */
-.project-card h3 {
-    color: #00ffd5;
-    margin-bottom: 20px;
-    font-size: 24px;
-}
 
-/* Project Description */
-.project-card p {
-    font-size: 15px;
-    opacity: 0.9;
-    margin-bottom: 20px;
-    line-height: 1.8;
-}
+/* =================================
+   PROJECT HEADING
+================================= */
 
-/* Project Features */
-.project-features {
+.project-heading {
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
     flex-wrap: wrap;
     gap: 12px;
-    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+.project-label {
+    color: #00ffd5;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+
+    background: rgba(0, 255, 213, 0.1);
+    border: 1px solid rgba(0, 255, 213, 0.3);
+
+    padding: 7px 13px;
+    border-radius: 20px;
+}
+
+.project-status {
+    color: #9dffdc;
+    font-size: 12px;
+
+    background: rgba(0, 255, 170, 0.1);
+    padding: 7px 13px;
+    border-radius: 20px;
+}
+
+
+/* =================================
+   PROJECT TITLE
+================================= */
+
+.project-card h3 {
+    color: #00ffd5;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+
+/* =================================
+   PROJECT DESCRIPTION
+================================= */
+
+.project-description p {
+    font-size: 15px;
+    line-height: 1.8;
+    opacity: 0.9;
+    margin-bottom: 18px;
+}
+
+
+/* =================================
+   PROJECT SUBSECTIONS
+================================= */
+
+.project-section {
+    margin-top: 35px;
+}
+
+.project-section h4 {
+    color: #00ffd5;
+    font-size: 18px;
+    margin-bottom: 17px;
+}
+
+
+/* =================================
+   KEY FEATURES
+================================= */
+
+.project-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
 }
 
 .project-features span {
     display: inline-block;
+
     padding: 9px 16px;
 
-    border: 1px solid #00ffd5;
+    border: 1px solid rgba(0, 255, 213, 0.55);
     border-radius: 25px;
 
     color: #00ffd5;
@@ -130,6 +222,7 @@ nav a:hover::after {
     font-weight: 500;
 
     background: rgba(0, 255, 213, 0.05);
+
     transition: 0.3s;
 }
 
@@ -138,7 +231,135 @@ nav a:hover::after {
     transform: translateY(-3px);
 }
 
-/* Footer */
+
+/* =================================
+   TECHNOLOGIES USED
+================================= */
+
+.technology-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.tech-tag {
+    display: inline-block;
+
+    padding: 10px 20px;
+
+    border-radius: 10px;
+
+    background: rgba(0, 255, 213, 0.09);
+    border: 1px solid rgba(0, 255, 213, 0.3);
+
+    color: #fff;
+    font-size: 13px;
+    font-weight: 500;
+
+    transition: 0.3s ease;
+}
+
+.tech-tag:hover {
+    background: #00ffd5;
+    color: #0f2027;
+    transform: translateY(-4px);
+}
+
+
+/* =================================
+   PROJECT SCREENSHOT GALLERY BUTTON
+================================= */
+
+.project-gallery-link {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.gallery-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 14px 28px;
+
+    background: linear-gradient(90deg, #00ffd5, #00c3ff);
+
+    color: #0f2027;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+
+    border-radius: 30px;
+    border: none;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+/* Prevent purple visited link */
+.gallery-btn:link,
+.gallery-btn:visited {
+    color: #0f2027;
+    text-decoration: none;
+}
+
+.gallery-btn:hover {
+    color: #0f2027;
+    background: linear-gradient(90deg, #00e6c0, #00aee8);
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 10px 30px rgba(0, 255, 213, 0.35);
+}
+
+.gallery-btn:active {
+    transform: translateY(-1px);
+}
+
+/* Keyboard focus */
+.gallery-btn:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 4px;
+}
+
+.gallery-btn .arrow {
+    font-size: 18px;
+}
+
+
+/* =================================
+   GITHUB BUTTON
+   (For future use)
+================================= */
+
+.github-btn {
+    display: inline-block;
+
+    padding: 11px 25px;
+
+    background: linear-gradient(90deg, #00ffd5, #00c3ff);
+
+    color: #0f2027;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.github-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 255, 213, 0.3);
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
 footer {
     text-align: center;
     padding: 20px;
@@ -147,8 +368,13 @@ footer {
     opacity: 0.6;
 }
 
-/* Tablet Responsive Design */
+
+/* =================================
+   TABLET RESPONSIVE DESIGN
+================================= */
+
 @media (max-width: 900px) {
+
     .projects {
         padding: 60px 6%;
     }
@@ -156,9 +382,14 @@ footer {
     .project-card {
         padding: 30px;
     }
+
 }
 
-/* Mobile Responsive Design */
+
+/* =================================
+   MOBILE RESPONSIVE DESIGN
+================================= */
+
 @media (max-width: 600px) {
 
     header {
@@ -186,11 +417,15 @@ footer {
     }
 
     .project-card h3 {
-        font-size: 20px;
+        font-size: 21px;
     }
 
-    .project-card p {
+    .project-description p {
         font-size: 14px;
+    }
+
+    .project-section h4 {
+        font-size: 16px;
     }
 
     .project-features {
@@ -201,4 +436,19 @@ footer {
         font-size: 12px;
         padding: 8px 12px;
     }
+
+    .technology-list {
+        gap: 9px;
+    }
+
+    .tech-tag {
+        font-size: 12px;
+        padding: 8px 14px;
+    }
+
+    .gallery-btn {
+        padding: 12px 20px;
+        font-size: 13px;
+    }
+
 }
